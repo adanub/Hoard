@@ -78,7 +78,7 @@ jobs:
       issues: write          # the "autorelease: pending" label rides the issues API
     steps:
       - name: Open or refresh the release PR
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         with:
           # Falls back to the built-in GITHUB_TOKEN, so this is inert until a RELEASE_PLEASE_TOKEN secret
           # exists. Adding one buys two things: it survives an org/repo policy that caps GITHUB_TOKEN, and
@@ -127,7 +127,7 @@ jobs:
     steps:
       - name: Create the release
         id: release
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN || github.token }}
           config-file: release-please-config.json
